@@ -1,6 +1,6 @@
 **# Rules And How To Play Guide:**
 * 	At the start of the game a controllable wizard is spawned in the middle of the map.
-* 	You can move around the map by pressing either W, A, S or D on your keyboard.
+* 	You can move this wizard around the map by pressing either W, A, S or D on your keyboard.
 * 	It is only possible to move within the visible window of the game.
 * 	By pressing any mouse key, a missile will spawn from your wizard and propagate in the direction of your mouse curser.
 * 	Every few second an enemy will spawn, with a 25% of it being a spider, and 75% being a zombie.
